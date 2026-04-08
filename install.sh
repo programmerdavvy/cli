@@ -4,7 +4,7 @@ set -e
 # Shipeed CLI installer
 # Usage: curl -fsSL https://raw.githubusercontent.com/shipeed/shipeed-cli/main/install.sh | bash
 
-REPO="shipeed/shipeed-cli"
+REPO="shipeed/cli"
 INSTALL_DIR="/usr/local/bin"
 
 # Detect OS and architecture
